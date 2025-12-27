@@ -1,0 +1,27 @@
+body{
+    background: linear-gradient( rgb(135, 207, 231), red);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    color: rgb(33, 33, 223);
+}
+.container{
+    text-align: center;
+    align-items: center;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    gap: 8px;
+    color: aliceblue;
+}
+
+.movie{
+    border: 3px solid #6d6ddd;
+    background-color: rgb(103, 103, 207);
+    padding: 15px;
+    width: 300px;
+    border-radius: 5px;
+}
